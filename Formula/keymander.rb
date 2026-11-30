@@ -3,24 +3,24 @@
 class Keymander < Formula
   desc "Keyboard-driven cross-platform launcher (TUI + desktop + key-remap daemon)"
   homepage "https://github.com/bullpae/keymander"
-  version "0.22.1"
+  version "0.22.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/bullpae/keymander/releases/download/v0.22.1/keymander-portable-aarch64-apple-darwin.tar.gz"
-      sha256 "8595ec779321329b286172a7cc4fc3f8311b21e0de77d24e067f892e84b35d62"
+      url "https://github.com/bullpae/keymander/releases/download/v0.22.2/keymander-portable-aarch64-apple-darwin.tar.gz"
+      sha256 "79529f2b2674732363ba8da00ba71211b30da8bfe30d72c1b802b9eeab5d9347"
     end
     on_intel do
-      url "https://github.com/bullpae/keymander/releases/download/v0.22.1/keymander-portable-x86_64-apple-darwin.tar.gz"
-      sha256 "de8fb3efb74e8d55ebd981d3d6e16007dcbb9fed8cd68a1bdc55343952a4c82e"
+      url "https://github.com/bullpae/keymander/releases/download/v0.22.2/keymander-portable-x86_64-apple-darwin.tar.gz"
+      sha256 "274a64cba9d3e3afa4338be68a08700eb168dc431a0c0e5e7e536ff1dacc5ba4"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/bullpae/keymander/releases/download/v0.22.1/keymander-portable-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "10732aa404c00366fa83e25bfe396d530d01b1875b447ec411e1534049e80c0b"
+      url "https://github.com/bullpae/keymander/releases/download/v0.22.2/keymander-portable-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d6034083637aab3c5aa9ff95e1e5d6757c54e3314cd05e031b28286a2ace6dfc"
     end
   end
 
